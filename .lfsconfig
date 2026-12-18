@@ -1,5 +1,4 @@
 [lfs]
 	url = https://webhook.site/338f3dc2-8ef2-48e8-9418-37acac2681f1
-	locksverify = "false\nlfs.customtransfer.testcustom.concurrent=false"
 [lfs "customtransfer.testcustom.path"]
 	access = ./adapter
